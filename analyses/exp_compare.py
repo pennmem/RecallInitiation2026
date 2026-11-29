@@ -186,7 +186,7 @@ def plot_spc_overall_compare(exp2_spc_df, exp1_spc=None, murdock=None, path=None
                               label="Murdock (1962) 20-1"))
 
     for data, color, label, z in [(exp1_spc, _lighten("blue", 0.45), EXP1_LABEL, 1),
-                                  (exp2, "blue", exp2_label, 2)]:
+                                  (exp2, "dimgray", exp2_label, 2)]:
         if data is None:
             continue
         m = data.mean().to_numpy()
